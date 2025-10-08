@@ -1,4 +1,3 @@
-# Teammeeting-Protokolle
 
 *Dokumentverantwortlicher: Projektleiterin, Yvonne Wagner*
 
