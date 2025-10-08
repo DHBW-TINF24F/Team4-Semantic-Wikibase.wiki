@@ -42,7 +42,7 @@
 * keine Probleme erkannt
 
 ----------------------------------------------
-### Protokoll Notizen:
+### Protokoll Notizen  
 ***Organisatorische Themen:***
 * Teamleiter schreibt die Teammeeting-Protokolle
 <br>
@@ -92,7 +92,7 @@ Vorschlag: Wasserfallmodell
 
 
 ----------------------------------------------
-### Protokoll Notizen:
+### Protokoll Notizen
 
 
 ----------------------------------------------
