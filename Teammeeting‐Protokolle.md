@@ -8,7 +8,9 @@
 |--------------------|------------|--------------------|
 | 00                 | 26.09.2025 | Gruppenfindung, Projekt Auswahl und Rollenverteilung|
 | 01                 | 08.10.2025 | Auswahl des Vorgehensmodells |
-| 02                 |            |                    |
+| 02                 | 17.10.2025 |                    |
+| 03                 | 24.10.2025 |                    |
+| XX                 | XX.10.2025 |                    |
 
 <br><br>
 
@@ -94,5 +96,30 @@ Vorschlag: Wasserfallmodell
 ----------------------------------------------
 ### Protokoll Notizen
 
+
+----------------------------------------------
+
+<br><br>
+
+## 03 Protokoll vom 24.10.2025
+***Status:***
+
+
+***Beschlüsse:***
+
+
+***Ergebnisse:***
+
+
+***Issue Tracker:***
+
+
+----------------------------------------------
+### Protokoll Notizen
+**Marina:**  
+[ ] Milestones in Github erstellt zum Linken der Issues (Änderungen können obv vorgenommen werden bzw. Beschreibungen hinzufügen)  
+[ ] Verschiedene Issues für erledigte Aufgaben erstellen (Organisation) (Kristanna & Yvonne)  
+Bsp. "Besprechung mit Kunden (Prof)", "Erstellung Anforderungsanalyse", "Vorbereiten Meeting-Protokoll"  
+[ ] Wenn möglich, hilfreiche Infos unter jeweiligem Issue schreiben (inkl. Schaubilder)  
 
 ----------------------------------------------
