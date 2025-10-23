@@ -4,13 +4,14 @@
 
 ## Überblick der Protokolle
 
-| Protokoll Nummer   | Datum      | Überblick Inhalt   |
-|--------------------|------------|--------------------|
-| 00                 | 26.09.2025 | Gruppenfindung, Projekt Auswahl und Rollenverteilung|
-| 01                 | 08.10.2025 | Auswahl des Vorgehensmodells |
-| 02                 | 17.10.2025 |                    |
-| 03                 | 24.10.2025 |                    |
-| XX                 | XX.10.2025 |                    |
+| Protokoll Nummer   | Datum      | Autor              | Überblick Inhalt   |
+|--------------------|------------|--------------------|--------------------|
+| 00                 | 26.09.2025 | Yvonne Wagner      | Gruppenfindung, Projekt Auswahl und Rollenverteilung|
+| 01                 | 08.10.2025 | Yvonne Wagner      | Auswahl des Vorgehensmodells|
+| 02                 | 17.10.2025 | Yvonne Wagner      | Abnahme Vorgehensmodell & Fortschritte Anforderungsanalyse|
+| 03                 | 24.10.2025 | Yvonne Wagner      |                    |
+| XX                 | XX.XX.XXXX | Yvonne Wagner      |                    |
+
 
 <br><br>
 
@@ -80,25 +81,31 @@ Vorschlag: Wasserfallmodell
 
 <br><br>
 
-## 02 Protokoll vom XX.XX.XXXX
+## 02 Protokoll vom 17.10.2025
 ***Status:***
-
+* Meilensteine: (~~genehmigt~~/~~abgelehnt~~/in Arbeit)
+* Anforderungsanalyse: (~~genehmigt~~/~~abgelehnt~~/in Arbeit)
 
 ***Beschlüsse:***
-
+* Wasserfallmodell mit den Meilensteinen wie im Projektplan beschrieben (genehmigt/~~abgelehnt~~/~~in Arbeit~~)
+* Konventionen für Dokumentenerstellung (~~genehmigt~~/~~abgelehnt~~/in Arbeit)
+* To-Do's bis zum nächsten Meeting
+  * Anforderungsanalyse abschließen
+  * Meilensteine abschließen
+  * Zeitplan, Kostenplan, Ressourcenplan finalisieren
 
 ***Ergebnisse:***
-
+* Nächstes Teammeeting: 24.10.25
 
 ***Issue Tracker:***
-
-
-----------------------------------------------
-### Protokoll Notizen
-
+* Projektverständnis
+* Anforderungsanalyse, durch fehlende Erfahrung
 
 ----------------------------------------------
+### Protokoll Notizen:
+* Es wurde bei der Einarbeitung in die Projektbeschreibung, viel mit KI-Programmen gearbeitet, da diese für alle Projektmitglieder einfacher und schneller zu verstehen waren
 
+----------------------------------------------
 <br><br>
 
 ## 03 Protokoll vom 24.10.2025
