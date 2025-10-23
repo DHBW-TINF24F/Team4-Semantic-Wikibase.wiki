@@ -124,10 +124,10 @@ Vorschlag: Wasserfallmodell
 ----------------------------------------------
 ### Protokoll Notizen
 **Marina:**  
-[ ] Milestones in Github erstellt zum Linken der Issues (Änderungen können obv vorgenommen werden bzw. Beschreibungen hinzufügen)  
-[ ] Verschiedene Issues für erledigte Aufgaben erstellen (Organisation) (Kristanna & Yvonne)  
+❕Milestones in Github erstellt zum Linken der Issues (Änderungen können obv vorgenommen werden bzw. Beschreibungen hinzufügen)  
+❕Verschiedene Issues für erledigte Aufgaben erstellen (Organisation) (Kristanna & Yvonne)  
 Bsp. "Besprechung mit Kunden (Prof)", "Erstellung Anforderungsanalyse", "Vorbereiten Meeting-Protokoll"  
-[ ] Wenn möglich, hilfreiche Infos unter jeweiligem Issue schreiben (inkl. Schaubilder)  
-[ ] Milestone 2: Dauer verlängern auf KW 44 oder 45?
+❕Wenn möglich, hilfreiche Infos unter jeweiligem Issue schreiben (inkl. Schaubilder)  
+❕Milestone 2: Dauer verlängern auf KW 44 oder 45?
 
 ----------------------------------------------
